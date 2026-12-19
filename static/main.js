@@ -79,8 +79,8 @@ function init(){
     window.clearInterval(timer);
     ctx.fillStyle = "black";
     ctx.fillRect(0,0,c.width,c.height);
-    vecfield=$('#drawVecs').attr('checked')=='checked';
-    potfield=$('#drawPoten').attr('checked')=='checked';
+    vecfield=$('#drawVecs').prop('checked');
+    potfield=$('#drawPoten').prop('checked');
     vectorSize=parseInt($('#vecSize').val(),10);
     pointCount=parseInt($('#particles').val(),10);
     
